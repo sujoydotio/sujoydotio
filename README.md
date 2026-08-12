@@ -1,3 +1,4 @@
+![logo](https://github.com/sujoydotio/sujoydotio/blob/main/banner.png)
 <h1 align="center">Hi 👋, I'm Sujoy Sow</h1>
 <h3 align="center">A passionate Full Satck developer from India</h3>
 
