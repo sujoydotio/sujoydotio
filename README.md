@@ -1,4 +1,4 @@
-![logo](https://github.com/sujoydotio/sujoydotio/blob/main/banner.png)
+![logo](https://github.com/sujoydotio/sujoydotio/blob/main/web-development-banner-icon-business-260nw-1812243436.webp)
 <h1 align="center">Hi 👋, I'm Sujoy Sow</h1>
 <h3 align="center">A passionate Full Satck developer from India</h3>
 
